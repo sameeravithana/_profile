@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-11-29",
   "scholarUrl": "https://scholar.google.com/citations?user=5PvG8ugAAAAJ",
   "removed_titles": [
     "Surprisingly Fragile: Assessing and Addressing Prompt Instability in Multimodal Foundation Models",
@@ -124,7 +124,7 @@
       "authors": "Sai Munikoti, Anurag Acharya, Sridevi Wagle, Sameera Horawalavithana",
       "venue": "AI to Accelerate Science and Engineering, The Thirty-Eighth Annual AAAI Conference on Artificial Intelligence",
       "year": 2023,
-      "citations": 34,
+      "citations": 35,
       "url": "https://arxiv.org/abs/2311.12289",
       "pdfUrl": "",
       "topics": [
@@ -136,7 +136,7 @@
       "authors": "Sai Munikoti, Anurag Acharya, Shivam Wagle, Sameera Horawalavithana",
       "venue": "Workshop on Scholarly Document Processing (SDP), EMNLP 2023",
       "year": 2023,
-      "citations": 17,
+      "citations": 18,
       "url": "https://aclanthology.org/2024.sdp-1.8/",
       "pdfUrl": "",
       "topics": [
@@ -160,7 +160,7 @@
       "authors": "Anurag Acharya, Sai Munikoti, Aaron Hellinger, Sara Smith, Shivam Wagle, Sameera Horawalavithana",
       "venue": "arXiv preprint",
       "year": 2023,
-      "citations": 20,
+      "citations": 21,
       "url": "https://arxiv.org/abs/2310.10920",
       "pdfUrl": "",
       "topics": [
@@ -473,7 +473,7 @@
       "authors": "Sameera Horawalavithana and Clayton Gandy and Juan Arroyo Flores and John Skvoretz and Adriana Iamnitchi",
       "venue": "arXiv preprint arXiv:1808.10837",
       "year": 2018,
-      "citations": 4,
+      "citations": 7,
       "url": "https://arxiv.org/abs/1808.10837",
       "pdfUrl": "",
       "topics": [],
