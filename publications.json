@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-06",
   "scholarUrl": "https://scholar.google.com/citations?user=5PvG8ugAAAAJ",
   "removed_titles": [
     "Surprisingly Fragile: Assessing and Addressing Prompt Instability in Multimodal Foundation Models",
@@ -124,7 +124,7 @@
       "authors": "Sai Munikoti, Anurag Acharya, Sridevi Wagle, Sameera Horawalavithana",
       "venue": "AI to Accelerate Science and Engineering, The Thirty-Eighth Annual AAAI Conference on Artificial Intelligence",
       "year": 2023,
-      "citations": 35,
+      "citations": 36,
       "url": "https://arxiv.org/abs/2311.12289",
       "pdfUrl": "",
       "topics": [
